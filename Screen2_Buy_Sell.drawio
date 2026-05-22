@@ -1,0 +1,144 @@
+<mxfile host="app.diagrams.net" modified="2024-01-01T00:00:00.000Z" agent="draw.io" version="21.0.0" type="device">
+  <diagram id="screen2" name="Screen 2 - Buy Sell">
+    <mxGraphModel dx="1422" dy="762" grid="0" gridSize="10" guides="1" tooltips="1" connect="0" arrows="0" fold="0" page="0" pageScale="1" pageWidth="400" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Phone Background -->
+        <mxCell id="2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1a1a2e;strokeColor=#444444;arcSize=6;strokeWidth=4;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="360" height="660" as="geometry" />
+        </mxCell>
+
+        <!-- Status Bar -->
+        <mxCell id="3" value="9:41 AM" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="36" y="30" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="WiFi  Bat" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=12;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="290" y="30" width="80" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Top Nav -->
+        <mxCell id="5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#16213e;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="22" y="55" width="356" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt; Back" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontColor=#00d4ff;" vertex="1" parent="1">
+          <mxGeometry x="36" y="62" width="80" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Trade" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="130" y="62" width="140" height="38" as="geometry" />
+        </mxCell>
+
+        <!-- Asset Header Card -->
+        <mxCell id="8" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f3460;strokeColor=#00d4ff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="36" y="122" width="308" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="BTC" style="text;html=1;strokeColor=none;fillColor=#f7931a;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#ffffff;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="46" y="138" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Bitcoin (BTC)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=15;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="100" y="128" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="$62,450.00" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=20;fontStyle=1;fontColor=#00d4ff;" vertex="1" parent="1">
+          <mxGeometry x="100" y="152" width="180" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="[+] +2.1% today" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=12;fontColor=#00ff99;" vertex="1" parent="1">
+          <mxGeometry x="100" y="180" width="140" height="16" as="geometry" />
+        </mxCell>
+
+        <!-- Buy / Sell Toggle -->
+        <mxCell id="13" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f3460;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="36" y="212" width="308" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="BUY" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00d4ff;strokeColor=none;fontColor=#1a1a2e;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="38" y="214" width="150" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="SELL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#888888;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="192" y="214" width="150" height="38" as="geometry" />
+        </mxCell>
+
+        <!-- Order Type -->
+        <mxCell id="16" value="Order Type" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#aaaaaa;" vertex="1" parent="1">
+          <mxGeometry x="36" y="266" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="  Market Order  v" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#16213e;strokeColor=#0f3460;strokeWidth=1;fontColor=#ffffff;fontSize=13;align=left;" vertex="1" parent="1">
+          <mxGeometry x="36" y="290" width="308" height="38" as="geometry" />
+        </mxCell>
+
+        <!-- Amount Input -->
+        <mxCell id="18" value="Amount (USD)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#aaaaaa;" vertex="1" parent="1">
+          <mxGeometry x="36" y="340" width="140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="$  500.00" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#16213e;strokeColor=#00d4ff;strokeWidth=2;fontColor=#ffffff;fontSize=16;align=left;" vertex="1" parent="1">
+          <mxGeometry x="36" y="364" width="308" height="44" as="geometry" />
+        </mxCell>
+
+        <!-- Preset Amount Buttons -->
+        <mxCell id="20" value="$100" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#16213e;strokeColor=#00d4ff;strokeWidth=1;fontColor=#00d4ff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="36" y="418" width="68" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="$500" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00d4ff;strokeColor=none;fontColor=#1a1a2e;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="112" y="418" width="68" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="$1000" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#16213e;strokeColor=#00d4ff;strokeWidth=1;fontColor=#00d4ff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="418" width="68" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="Max" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#16213e;strokeColor=#00d4ff;strokeWidth=1;fontColor=#00d4ff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="264" y="418" width="80" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Estimated BTC -->
+        <mxCell id="24" value="Estimated BTC" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#aaaaaa;" vertex="1" parent="1">
+          <mxGeometry x="36" y="462" width="150" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="~ 0.00801 BTC" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=13;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="210" y="462" width="134" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- Fee -->
+        <mxCell id="26" value="Platform Fee (0.2%)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#aaaaaa;" vertex="1" parent="1">
+          <mxGeometry x="36" y="490" width="180" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="27" value="$1.00" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=13;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="280" y="490" width="64" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- Divider -->
+        <mxCell id="28" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#0f3460;" vertex="1" parent="1">
+          <mxGeometry x="36" y="518" width="308" height="8" as="geometry" />
+        </mxCell>
+
+        <!-- Total -->
+        <mxCell id="29" value="Total" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="36" y="528" width="100" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="$501.00" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#00d4ff;" vertex="1" parent="1">
+          <mxGeometry x="230" y="528" width="114" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Confirm Button -->
+        <mxCell id="31" value="Confirm Buy" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00d4ff;strokeColor=none;fontColor=#1a1a2e;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="36" y="566" width="308" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Bottom Navigation -->
+        <mxCell id="32" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#16213e;strokeColor=#0f3460;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="22" y="618" width="356" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="[home]&#xa;Home" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="36" y="620" width="70" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="34" value="[chart]&#xa;Market" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="116" y="620" width="70" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="35" value="[trade]&#xa;Trade" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#00d4ff;" vertex="1" parent="1">
+          <mxGeometry x="196" y="620" width="70" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="36" value="[user]&#xa;Profile" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="276" y="620" width="70" height="52" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
